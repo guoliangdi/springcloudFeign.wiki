@@ -19,9 +19,9 @@
 
 ![gitlab01](gitlab01.png)
 
-![gitlab02](/gitlab02.png)
+![gitlab02](gitlab02.png)
 
-![gitlab03](/bootstrap/gitlab03.png)
+![gitlab03](gitlab03.png)
 
 * 1.2 mvn build
 
