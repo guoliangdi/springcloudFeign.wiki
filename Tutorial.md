@@ -11,15 +11,15 @@
 
 ~~ 参考：Jenkinsfile.node.groovy ~~
 
-![jenkins01](/bootstrap/jenkins01.png)
+![jenkins01](jenkins01.png)
 
 * 1.1 gitlab config webhook
 
 - Settings >> Integrations >> Webhooks
 
-![gitlab01](/bootstrap/gitlab01.png)
+![gitlab01](gitlab01.png)
 
-![gitlab02](/bootstrap/gitlab02.png)
+![gitlab02](/gitlab02.png)
 
 ![gitlab03](/bootstrap/gitlab03.png)
 
